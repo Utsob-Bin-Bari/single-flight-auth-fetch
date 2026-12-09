@@ -1,0 +1,24 @@
+{
+  "name": "single-flight-auth-fetch",
+  "version": "0.1.0",
+  "description": "A fetch wrapper that adds a bearer token and refreshes it once, however many requests get a 401 at the same time.",
+  "license": "MIT",
+  "author": "Md. Utsob Bin Bari",
+  "type": "module",
+  "exports": "./src/createAuthFetch.ts",
+  "types": "./src/createAuthFetch.ts",
+  "files": ["src"],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["fetch", "auth", "refresh-token", "single-flight", "react-native"],
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
